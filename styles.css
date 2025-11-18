@@ -1,0 +1,154 @@
+@font-face {
+  font-family: "monda";
+  src: 
+    url("fonts/Monda-Regular.woff2") format("woff2"),
+    url("fonts/Monda-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "rubik";
+  src: 
+    url("fonts/Rubik-Regular.woff2") format("woff2"),
+    url("fonts/Rubik-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  background-color: lightgrey;
+}
+
+.container {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-columns: 1fr 1fr 3fr;
+  grid-template-rows: 1fr 1fr 7fr;
+}
+
+.sidebar {
+  width: 270px;
+  display: grid;
+  background: lightseagreen;
+  color: white;
+  grid-row: 1 / 4;
+  font-family: "monda", sans-serif;
+}
+
+.search {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-auto-flow: column;
+  align-items: center;
+  justify-content: space-between;
+  grid-column: 2 / 4;
+  font-family: "rubik", sans-serif;
+  padding: 10px;
+  background-color: white;
+}
+
+.search-bar {
+  height: 28px;
+  width: 280px;
+}
+
+i {
+  padding: 10px;
+}
+
+.header {
+  display: grid;
+  gap: 10px;
+  grid-auto-flow: column;
+  height: 60px;
+  align-items: center;
+  grid-column: 2 / 4;
+  font-family: "rubik", sans-serif;
+  box-shadow: 0 4px 2px -2px gray;
+  background-color: white;
+  grid-template-columns: 0.3fr 7fr 1fr 1fr 1fr;
+}
+
+.main-head {
+  grid-column: 1 / 2;
+  grid-row: 1 / 2;
+}
+
+.main-content {
+  display: grid;
+  grid-template-columns: 200px 650px 200px 200px;
+  grid-template-rows: 50px 200px 80px 200px;
+  padding: 10px;
+  gap: 20px;
+}
+
+.tile {
+  padding: 15px;
+  text-align: left;
+  background-color: white;
+  border-radius: 8px;
+  border-left: 8px solid orange;
+}
+
+.pre-1 {
+  font-size: 13px;
+  text-wrap: auto;
+}
+
+.pre-2 {
+  font-size: 12px;
+}
+
+.main {
+  display: grid;
+  grid-auto-flow: column;
+  grid-column: 2 / 4;
+  font-family: "rubik", sans-serif;
+}
+
+.main-1 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(200px, 42%));
+  grid-template-rows: repeat(3, 200px);
+  grid-column: 1 / 3;
+  grid-row: 2 / 6;
+  gap: 20px;
+}
+
+.main-2 {
+  grid-auto-flow: row;
+  grid-row: 1 / 3;
+  width: clamp(200px, 80%, 450px);
+}
+
+.main-3 {
+  grid-auto-flow: row;
+  grid-row: 4 / 5;
+}
+
+.main-2,
+.main-3 {
+  display: grid;
+  grid-column: 3 / 4;
+  
+}
+
+a:link, a:visited {
+  text-decoration: none;
+  color: white;
+  padding: 15px 25px;
+  display: inline-block;
+}
+a:hover {
+  color: brown;
+  text-decoration: underline;
+  background-color: transparent;
+}
+
+button {
+  border-radius: 25px;
+  height: 35px;
+  width: 90px;
+}
